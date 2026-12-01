@@ -1,0 +1,49 @@
+{
+  "selection_flow": {
+    "initial_records": 1420,
+    "exact_duplicate_titles_removed": 245,
+    "case_insensitive_duplicates_removed": 13,
+    "total_duplicates_removed": 258,
+    "pre_2010_removed": 33,
+    "non_publication_records_removed": 19,
+    "final_documents": 1110
+  },
+  "year_coverage": {
+    "documents_with_year_2010_2025 (temporal analysis)": 927,
+    "documents_2026_partial_year": 33,
+    "documents_without_year (modeling only)": 150
+  },
+  "text": {
+    "documents_with_abstract": 43,
+    "pct_with_abstract": 3.87,
+    "lda_tokens_mean": 14.53,
+    "lda_tokens_median": 10.0,
+    "lda_tokens_std": 25.02,
+    "lda_tokens_min": 1,
+    "lda_tokens_q1": 8.0,
+    "lda_tokens_q3": 12.0,
+    "lda_tokens_max": 352,
+    "lda_tokens_mean_title_only": 9.88,
+    "lda_tokens_mean_with_abstract": 129.98,
+    "lda_vocabulary_size_before_filter": 3329
+  },
+  "docs_per_year": {
+    "2010": 26,
+    "2011": 36,
+    "2012": 29,
+    "2013": 34,
+    "2014": 48,
+    "2015": 29,
+    "2016": 36,
+    "2017": 46,
+    "2018": 64,
+    "2019": 61,
+    "2020": 78,
+    "2021": 73,
+    "2022": 109,
+    "2023": 93,
+    "2024": 84,
+    "2025": 81,
+    "2026": 33
+  }
+}

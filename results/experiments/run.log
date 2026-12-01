@@ -1,0 +1,97 @@
+[17:58:12] === TAHAP 2 mulai | out=hasil_tahap2 | quick=False | dry_run=False | seeds=[42, 101, 202, 303, 404, 505, 606, 707, 808, 909]
+[17:58:15] NLP backend: nltk 3.10.4
+[17:58:15] Data: 1110 dokumen | BERTopic: 1109 | min_cluster_size(rule)=36
+[17:58:23] env: Intel(R) Xeon(R) Processor @ 2.10GHz | RAM 8.41 GB | GPU -
+[17:58:23] repro: LDA match 1.000 | BERTopic match 1.000
+[17:58:23] LDA vocab setelah filter_extremes: 970
+[17:58:23] ksearch: 140 run tersisa (K=2..15 x 10 seed)
+[17:58:54]   ksearch 10/140
+[17:59:23]   ksearch 20/140
+[17:59:54]   ksearch 30/140
+[18:00:24]   ksearch 40/140
+[18:00:53]   ksearch 50/140
+[18:01:24]   ksearch 60/140
+[18:01:53]   ksearch 70/140
+[18:02:22]   ksearch 80/140
+[18:02:52]   ksearch 90/140
+[18:03:21]   ksearch 100/140
+[18:03:51]   ksearch 110/140
+[18:04:22]   ksearch 120/140
+[18:04:51]   ksearch 130/140
+[18:05:22]   ksearch 140/140
+[18:05:22] K* (LDA) = 3
+[18:05:22] memuat model embedding dari: <local-models>/all-MiniLM-L6-v2
+[18:05:29] embedding sentence-transformers/all-MiniLM-L6-v2: (1109, 384), encode 6.8s
+[18:05:34]   main LDA s42: Cv=0.4144 TD=0.833
+[18:05:47]   main BERT s42: K=10 Cv=0.4826 TD=0.944 outlier 82->2
+[18:05:52]   main LDA s101: Cv=0.3940 TD=0.733
+[18:05:55]   main BERT s101: K=11 Cv=0.4591 TD=0.960 outlier 131->1
+[18:06:01]   main LDA s202: Cv=0.4128 TD=0.767
+[18:06:04]   main BERT s202: K=12 Cv=0.4839 TD=0.953 outlier 147->2
+[18:06:09]   main LDA s303: Cv=0.3263 TD=0.700
+[18:06:12]   main BERT s303: K=8 Cv=0.4566 TD=0.972 outlier 137->2
+[18:06:17]   main LDA s404: Cv=0.4426 TD=0.867
+[18:06:21]   main BERT s404: K=12 Cv=0.4748 TD=0.925 outlier 226->2
+[18:06:27]   main LDA s505: Cv=0.4228 TD=0.733
+[18:06:30]   main BERT s505: K=13 Cv=0.4805 TD=0.916 outlier 121->1
+[18:06:35]   main LDA s606: Cv=0.3584 TD=0.700
+[18:06:39]   main BERT s606: K=13 Cv=0.4886 TD=0.922 outlier 146->2
+[18:06:44]   main LDA s707: Cv=0.4350 TD=0.833
+[18:06:47]   main BERT s707: K=13 Cv=0.5172 TD=0.948 outlier 134->1
+[18:06:54]   main LDA s808: Cv=0.3638 TD=0.833
+[18:06:57]   main BERT s808: K=13 Cv=0.4690 TD=0.932 outlier 142->2
+[18:07:03]   main LDA s909: Cv=0.3759 TD=0.700
+[18:07:06]   main BERT s909: K=10 Cv=0.4310 TD=0.967 outlier 131->2
+[18:08:12] === TAHAP 2 mulai | out=hasil_tahap2 | quick=False | dry_run=False | seeds=[42, 101, 202, 303, 404, 505, 606, 707, 808, 909]
+[18:08:15] NLP backend: nltk 3.10.4
+[18:08:15] Data: 1110 dokumen | BERTopic: 1109 | min_cluster_size(rule)=36
+[18:08:21] env: Intel(R) Xeon(R) Processor @ 2.10GHz | RAM 8.41 GB | GPU -
+[18:08:21] repro: LDA match 1.000 | BERTopic match 1.000
+[18:08:21] LDA vocab setelah filter_extremes: 970
+[18:08:21] ksearch: 0 run tersisa (K=2..15 x 10 seed)
+[18:08:21] K* (LDA) = 3
+[18:08:21] embedding sentence-transformers/all-MiniLM-L6-v2: (1109, 384), encode 6.8s
+[18:08:51] matched selesai (LDA K=13; BERTopic->3)
+[18:09:16]   mcs=20 selesai
+[18:09:42]   mcs=30 selesai
+[18:10:08]   mcs=36 selesai
+[18:10:32]   mcs=50 selesai
+[18:10:58]   mcs=80 selesai
+[18:11:01]   ablation dimred:pca selesai
+[18:11:27]   ablation cluster:kmeans selesai
+[18:11:27] memuat model embedding dari: <local-models>/all-MiniLM-L6-v2
+[18:12:21]   ablation input:title_only selesai
+[18:12:21] memuat model embedding dari: <local-models>/all-MiniLM-L12-v2
+[18:13:01]   ablation emb:sentence-transformers/all-MiniLM-L12-v2 selesai
+[18:13:01] memuat model embedding dari: <local-models>/paraphrase-multilingual-MiniLM-L12-v2
+[18:14:09]   ablation emb:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 selesai
+[18:14:22]   scal 0.25 selesai
+[18:14:44]   scal 0.5 selesai
+[18:15:13]   scal 0.75 selesai
+[18:15:50]   scal 1.0 selesai
+[18:15:50] humaneval: formulir 13 topik dibuat (Set A/B anonim)
+[18:15:50] === SELESAI dalam 7.6 menit. Zip folder 'hasil_tahap2' lalu unggah ke Claude.
+[19:58:54] === TAHAP 2 mulai | out=hasil_tahap2 | quick=False | dry_run=False | seeds=[42, 101, 202, 303, 404, 505, 606, 707, 808, 909]
+[19:59:00] NLP backend: nltk 3.10.4
+[19:59:00] Data: 1110 dokumen | BERTopic: 1109 | min_cluster_size(rule)=36
+[19:59:03] LDA vocab setelah filter_extremes: 970
+[19:59:03] K* (LDA) = 3
+[19:59:03] embedding sentence-transformers/all-MiniLM-L6-v2: (1109, 384), encode 6.8s
+[19:59:11]   LDA K=4 s42: Cv=0.4093 NPMI=0.0468 TD=0.650
+[19:59:16]   LDA K=4 s101: Cv=0.3567 NPMI=0.0075 TD=0.750
+[19:59:22]   LDA K=4 s202: Cv=0.4478 NPMI=0.0324 TD=0.725
+[19:59:28]   LDA K=4 s303: Cv=0.4022 NPMI=0.0021 TD=0.675
+[19:59:33]   LDA K=4 s404: Cv=0.4268 NPMI=0.0167 TD=0.750
+[19:59:40]   LDA K=4 s505: Cv=0.3991 NPMI=0.0088 TD=0.650
+[19:59:45]   LDA K=4 s606: Cv=0.3509 NPMI=0.0214 TD=0.625
+[19:59:51]   LDA K=4 s707: Cv=0.4189 NPMI=0.0535 TD=0.750
+[19:59:57]   LDA K=4 s808: Cv=0.3426 NPMI=0.0259 TD=0.800
+[20:00:03]   LDA K=4 s909: Cv=0.3519 NPMI=0.0207 TD=0.625
+[20:00:03]   ablation dimred:pca selesai
+[20:00:03]   ablation cluster:kmeans selesai
+[20:00:03]   ablation input:title_only selesai
+[20:01:36]   ablation ctfidf:bm25_off selesai
+[20:02:00]   ablation vectorizer:unigram selesai
+[20:02:00]   ablation emb:sentence-transformers/all-MiniLM-L12-v2 selesai
+[20:02:00]   ablation emb:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 selesai
+[20:02:00] === SELESAI dalam 3.1 menit. Zip folder 'hasil_tahap2' lalu unggah ke Claude.

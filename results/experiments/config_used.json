@@ -1,0 +1,87 @@
+{
+  "seeds": [
+    42,
+    101,
+    202,
+    303,
+    404,
+    505,
+    606,
+    707,
+    808,
+    909
+  ],
+  "top_n_words": 10,
+  "lda": {
+    "library": "gensim.models.LdaModel",
+    "inference": "online variational Bayes (Hoffman et al., 2010)",
+    "alpha": "auto (asymmetric, learned from data)",
+    "eta": "auto (learned from data)",
+    "passes": 20,
+    "iterations": 50,
+    "chunksize": 2000,
+    "update_every": 1,
+    "dictionary_filter": {
+      "no_below": 3,
+      "no_above": 0.5
+    },
+    "k_search_range": [
+      2,
+      15
+    ],
+    "k_selection_rule": "K with the highest mean Cv (shared reference, V6) across 10 seeds among K=3..15; K=2 excluded a priori because a binary split cannot represent a research portfolio (rule fixed before the final run; the global maximum is also reported)"
+  },
+  "bertopic": {
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2 (384-d)",
+    "umap": {
+      "n_neighbors": 15,
+      "n_components": 5,
+      "min_dist": 0.0,
+      "metric": "cosine"
+    },
+    "hdbscan": {
+      "min_cluster_size": "floor(n_docs/30)",
+      "min_samples": 3,
+      "metric": "euclidean",
+      "cluster_selection_method": "eom",
+      "min_cluster_size_value": 36
+    },
+    "vectorizer": {
+      "type": "CountVectorizer",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "stop_words": "NLTK English + sklearn English + generic academic list"
+    },
+    "ctfidf": {
+      "bm25_weighting": true,
+      "reduce_frequent_words": true
+    },
+    "outlier_reduction": "reduce_outliers(strategy='c-tf-idf') then update_topics()"
+  },
+  "evaluation": {
+    "coherence_final": "C_v, gensim CoherenceModel, shared reference corpus (title_clean_bertopic -> lowercase, digits/punctuation removed, WordNet-lemmatized); topic words lemmatized, multi-word phrases split into unigrams, first 10 unique unigrams per topic (V6)",
+    "npmi": "C_NPMI, same setup as V6",
+    "diversity_final": "unique unigrams / (K x 10) on the V6 word lists",
+    "silhouette": "BERTopic: UMAP space (euclidean); both models: SBERT space (cosine) on the common document set",
+    "perplexity": "LDA only; 2^(-per-word bound), in-sample and held-out (80/20 split)"
+  },
+  "temporal": {
+    "full_years": [
+      2010,
+      2025
+    ],
+    "partial_year": 2026,
+    "documents_without_year": "used for modeling, excluded from temporal analysis"
+  },
+  "dry_run": false,
+  "quick": false,
+  "data": {
+    "file": "data_final.csv",
+    "n_docs": 1110,
+    "n_docs_bertopic": 1109,
+    "n_docs_dropped_bertopic_len_le_5": 1
+  }
+}

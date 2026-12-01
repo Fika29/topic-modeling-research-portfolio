@@ -1,0 +1,11 @@
+Model,Variant,Topics,Cv,NPMI,TD,Silhouette UMAP,ΔCv vs main,"p (Wilcoxon, Cv)"
+BERTopic,"Main (all-MiniLM-L6-v2, UMAP, HDBSCAN, title+abstract)",11.5 ± 1.7,0.4743 ± 0.0228,-0.0233 ± 0.0346,0.9439 ± 0.0195,0.3567 ± 0.0270,—,—
+BERTopic,Dimensionality reduction: PCA instead of UMAP,2.0 ± 0.0,0.4655 ± 0.0776,0.0201 ± 0.0168,0.9778 ± 0.0287,0.0961 ± 0.0545,-0.0088,0.7695
+BERTopic,Clustering: k-means instead of HDBSCAN,13.0 ± 0.0,0.4700 ± 0.0168,0.0349 ± 0.0260,0.9206 ± 0.0071,0.5007 ± 0.0087,-0.0043,0.6953
+BERTopic,Input: title only (no abstracts),12.0 ± 1.6,0.4092 ± 0.0281,-0.0094 ± 0.0250,0.9270 ± 0.0109,0.3414 ± 0.0299,-0.0651,0.001953
+LDA,Input: title only (no abstracts),3.0 ± 0.0,0.3558 ± 0.0435,0.0090 ± 0.0189,0.7467 ± 0.0526,—,-0.0388,0.04883
+BERTopic,"Embedding: all-MiniLM-L12-v2 (English, 12 layers)",10.1 ± 2.7,0.4822 ± 0.0364,-0.0244 ± 0.0411,0.9441 ± 0.0216,0.2200 ± 0.0742,+0.0079,0.7695
+BERTopic,Embedding: paraphrase-multilingual-MiniLM-L12-v2 (50+ languages),5.5 ± 2.8,0.4485 ± 0.0651,-0.0275 ± 0.0415,0.9635 ± 0.0257,0.2819 ± 0.0500,-0.0258,0.2754
+BERTopic,c-TF-IDF: BM25 weighting off,11.5 ± 1.7,0.4795 ± 0.0188,-0.0170 ± 0.0323,0.9472 ± 0.0187,0.3568 ± 0.0270,+0.0052,0.08398
+BERTopic,Vectorizer: unigrams only (no bigrams),11.5 ± 1.7,0.4234 ± 0.0143,-0.0997 ± 0.0126,0.9744 ± 0.0081,0.3584 ± 0.0249,-0.0509,0.001953
+LDA,"Main (K=3, title+abstract)",3.0 ± 0.0,0.3946 ± 0.0376,0.0310 ± 0.0169,0.7700 ± 0.0656,—,—,—

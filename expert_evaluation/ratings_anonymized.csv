@@ -1,0 +1,131 @@
+rater,code,model,topic,interp,relev,useful,label,comment
+E01,T01,BERTopic,B4,4,4,4,Text Mining & Analisis Sentimen,
+E01,T02,LDA,L2,3,3,2,Pengembangan Sistem Informasi (umum),
+E01,T03,BERTopic,B6,4,5,5,SI Spasial Berbasis Web,
+E01,T04,BERTopic,B7,5,5,4,Usability & User Experience,
+E01,T05,BERTopic,B9,4,4,3,Kepuasan Pengguna (EUCS),
+E01,T06,LDA,L1,2,3,2,Tinjauan Literatur & Etika TI,
+E01,T07,LDA,L3,3,4,2,Evaluasi Penggunaan Aplikasi,
+E01,T08,BERTopic,B10,4,5,4,"Tata Kelola, Keamanan & Etika TI",
+E01,T09,BERTopic,B1,2,3,2,SI Manajemen & Pendukung Keputusan,
+E01,T10,BERTopic,B3,3,3,3,SI Inventory & Proses Bisnis,
+E01,T11,BERTopic,B5,3,4,4,Perencanaan Strategis & Kesuksesan SI,
+E01,T12,BERTopic,B2,5,5,4,Penerimaan Teknologi (UTAUT/TAM),
+E01,T13,BERTopic,B8,4,3,2,Keuangan & Perbankan Syariah,
+E02,T01,BERTopic,B4,4,5,4,Text Mining and Machine Learning Classification,Tema sangat jelas pada ranah NLP/Text Mining dan klasifikasi sentimen berbasis ML
+E02,T02,LDA,L2,2,4,3,Information Systems Development ,"Contoh judul mencampur berbagai domain berbeda seperti WebGIS, SPK, dan kinerja SI) sehingga tumpang tindih dengan T03 dan T09."
+E02,T03,BERTopic,B6,4,4,4,Spatial Information Systems,
+E02,T04,BERTopic,B7,5,5,5,UI/UX Design atau Usability Evaluation,"contoh judul sepeerti HCD, goal directed design dan UEQ sangat tepat diklasifikasikan pada evaluasi usability dan perancangan UI/UX"
+E02,T05,BERTopic,B9,5,4,4,IS Quality Evaluation,
+E02,T06,LDA,L1,3,4,4,,
+E02,T07,LDA,L3,4,4,4,User Acceptance Behavior,
+E02,T08,BERTopic,B10,4,4,5,IT Governance atau IS Security,
+E02,T09,BERTopic,B1,4,5,5,Information and Knowledge Management System,
+E02,T10,BERTopic,B3,4,4,4,Business Information System,
+E02,T11,BERTopic,B5,4,4,5,Implementation and Strategic Planning IS,
+E02,T12,BERTopic,B2,5,5,5,Adoption Technology Acceptance,Tema sangat jelas dan konsisten antara keywords dan contoh judul
+E02,T13,BERTopic,B8,4,4,5,Sharia Banking,
+E03,T01,BERTopic,B4,4,4,5,Intelligent Text Analytics & Sentiment Mining,"Kata translation kurang selaras dengan mayoritas judul yang berfokus pada analisis sentimen, text mining, dan opini publik."
+E03,T02,LDA,L2,4,5,4,Information Systems Design & Development,"Keyword dan judul cukup mengarah pada perancangan sistem informasi, tetapi masih mencakup beragam aplikasi, metode dan domain sehingga tema belum terlalu spesifik."
+E03,T03,BERTopic,B6,5,5,5,Geospatial Information Systems & Spatial Analytics,"Sangat jelas karena keyword spatial, distribution, UML, modeling language, dan web-based mengarah pada pengembangan sistem informasi spasial berbasis web. Artikel juga konsisten."
+E03,T04,BERTopic,B7,5,5,5,Usability Evaluation dan User Experience (UX),"Sangat jelas dan konsisten pada pengujian usability, UX, dan UI menggunakan metode seperti USE, UEQ, dan Nielsen"
+E03,T05,BERTopic,B9,5,5,5,User Satisfaction,Keyword EUCS dan user satisfaction serta contoh judul sudah konsisten mengarah pada evaluasi kepuasan pengguna terhadap sistem informasi.
+E03,T06,LDA,L1,3,4,3,Digital Ethics & Data Privacy,"Memuat systematic literature review, keamanan/privasi data, dan balanced scorecard, namun cukup luas sehingga koherensinya sedang"
+E03,T07,LDA,L3,4,5,5,Digital Behavior Analytics & Technology Continuance,"Mayoritas judul membahas continuance intention, adopsi, dan switching behavior pengguna (telemedicine, e-government, streaming), meski ada satu judul analisis sentimen yang kurang pas."
+E03,T08,BERTopic,B10,5,5,5,"Cybersecurity Governance, Digital Trust & Responsible IT","Keyword dan contoh judul sangat konsisten mengarah pada tata kelola TI, keamanan informasi, etika profesional, dan evaluasi menggunakan framework."
+E03,T09,BERTopic,B1,4,5,5,Intelligent Decision Support & Knowledge-Based Systems,"Keyword mengarah pada sistem pendukung keputusan dan manajemen pengetahuan, tetapi contoh judul mencakup beragam aplikasi sistem informasi organisasi"
+E03,T10,BERTopic,B3,5,5,5,Enterprise Systems,"Keyword dan contoh judul konsisten membahas sistem informasi inventory, purchasing, serta pengelolaan operasional bisnis"
+E03,T11,BERTopic,B5,5,5,5,Digital Strategy & Information Systems Transformation,Cukup jelas mengarah ke strategic information systems planning (Ward & Peppard) dan literature review terkait kesuksesan/kesiapan SI
+E03,T12,BERTopic,B2,5,5,5,Penerimaan & Kepuasan Pengguna Sistem Digital,"Keyword dan contoh judul sangat konsisten membahas penerimaan teknologi dan niat penggunaan melalui model TAM, UTAUT, dan ECM"
+E03,T13,BERTopic,B8,4,5,4,Islamic FinTech & Digital Finance,"Keyword mengarah pada keuangan dan perbankan syariah, tetapi contoh judul mencakup aspek hukum, profitabilitas, governance, dan literasi sehingga cakupan tema relatif luas"
+E04,T01,BERTopic,B4,4,4,5,,
+E04,T02,LDA,L2,4,4,5,,
+E04,T03,BERTopic,B6,3,3,4,,
+E04,T04,BERTopic,B7,4,5,3,,
+E04,T05,BERTopic,B9,3,3,3,,
+E04,T06,LDA,L1,3,2,3,,
+E04,T07,LDA,L3,4,4,3,,
+E04,T08,BERTopic,B10,5,5,4,,
+E04,T09,BERTopic,B1,2,3,3,,banyak sekali keyword rendundant
+E04,T10,BERTopic,B3,5,1,2,,"keywords mengerucut ke 1 topik, tapi tidak menunjukkan ""SI""-nya"
+E04,T11,BERTopic,B5,4,3,3,,
+E04,T12,BERTopic,B2,3,4,3,,
+E04,T13,BERTopic,B8,3,1,4,,
+E05,T01,BERTopic,B4,3,4,4,,
+E05,T02,LDA,L2,4,5,5,,
+E05,T03,BERTopic,B6,5,4,4,,
+E05,T04,BERTopic,B7,5,5,5,,
+E05,T05,BERTopic,B9,5,5,4,,
+E05,T06,LDA,L1,2,3,3,,
+E05,T07,LDA,L3,4,5,5,,
+E05,T08,BERTopic,B10,5,5,5,,
+E05,T09,BERTopic,B1,3,4,4,,
+E05,T10,BERTopic,B3,4,5,5,,
+E05,T11,BERTopic,B5,5,5,5,,
+E05,T12,BERTopic,B2,5,5,5,,
+E05,T13,BERTopic,B8,5,4,4,,
+E06,T01,BERTopic,B4,5,5,5,,overall sangat relevan dengan objek keilmuan sistem informasi
+E06,T02,LDA,L2,5,5,5,,sangat relevan
+E06,T03,BERTopic,B6,5,5,5,,
+E06,T04,BERTopic,B7,4,4,4,,topik seperti ini perlu dilakukan riset yang mendalam terkait urgensi dari redesign sebuah interface
+E06,T05,BERTopic,B9,3,3,3,,topik seperti ini diperlukan urgensi yang mendalam agar topik serupa dapat bermanfaat bagi sebuah instansi
+E06,T06,LDA,L1,3,3,3,,
+E06,T07,LDA,L3,3,3,3,,
+E06,T08,BERTopic,B10,4,4,4,,
+E06,T09,BERTopic,B1,5,5,5,,
+E06,T10,BERTopic,B3,5,5,5,,
+E06,T11,BERTopic,B5,5,5,5,,
+E06,T12,BERTopic,B2,3,3,3,,"diperlukan objet yang memiliki tingkat urgensi yang tinggi, agar penelitian ini bisa lebih bermanfaat"
+E06,T13,BERTopic,B8,1,1,1,,tidak relvan dengan object keilmuan sistem informasi
+E07,T01,BERTopic,B4,5,3,3,,
+E07,T02,LDA,L2,4,3,3,,
+E07,T03,BERTopic,B6,5,5,5,,
+E07,T04,BERTopic,B7,5,5,5,,
+E07,T05,BERTopic,B9,5,5,5,,
+E07,T06,LDA,L1,3,2,2,,
+E07,T07,LDA,L3,5,4,5,,
+E07,T08,BERTopic,B10,5,5,5,,
+E07,T09,BERTopic,B1,1,1,1,,
+E07,T10,BERTopic,B3,1,1,1,,
+E07,T11,BERTopic,B5,5,5,5,,
+E07,T12,BERTopic,B2,5,4,5,,
+E07,T13,BERTopic,B8,5,5,5,,
+E08,T01,BERTopic,B4,4,5,4,Analisis Sentimen dan juga Text Mining,"Contoh judulnya didominasi oleh analisis sentimen, dan beberapa kata kuncinya kurang spesifik."
+E08,T02,LDA,L2,3,5,4,Pengembangan Sistem Informasi dan Sistem Pendukung Keputusan,"Tema masih luas karena mencakup pengembangan sistem, SPK, dan question answering."
+E08,T03,BERTopic,B6,4,4,4,Sistem Informasi Geospasial Berbasis Web,"Contoh judulnya membahas mengenai sistem informasi spasial berbasis web, sedangkan kata kunci UML lebih berfokus pada pemodelan sistem dan belum tercermin dalam judul penelitian."
+E08,T04,BERTopic,B7,5,5,4,Usability dan User Experience,
+E08,T05,BERTopic,B9,5,5,4,Kepuasan Pengguna Sistem Informasi,
+E08,T06,LDA,L1,2,3,2,"Isu Etika, Tata Kelola, dan juga Implementasi Sistem Informasi",Kata kunci dan judulnya cukup beragam sehingga fokus temanya belum kuat.
+E08,T07,LDA,L3,3,4,4,Penerimaan dan Keberlanjutan Penggunaan Teknologi,"Contoh judulnya membahas tentang penerimaan dan penggunaan teknologi, sedangkan satu judul membahas analisis sentimen yang berarti tidak sejalan dengan topik lainnya."
+E08,T08,BERTopic,B10,4,5,5,"Tata Kelola TI, Keamanan Informasi, dan Etika",
+E08,T09,BERTopic,B1,3,4,3,Sistem Informasi Manajemen dan Pengelolaan Pengetahuan,Contoh judulnya lebih banyak mengarah pada sistem informasi manajemen dan kepegawaian daripada knowledge management.
+E08,T10,BERTopic,B3,4,5,4,Sistem Informasi Persediaan dan Rantai Pasok,"Judulnya lebih mengarah pada sistem informasi persediaan, sedangkan kata kunci pemasaran dan e-commerce belum terlihat jelas pada judul-judul tersebut."
+E08,T11,BERTopic,B5,5,5,5,Perencanaan Strategis dan Keberhasilan Sistem Informasi,
+E08,T12,BERTopic,B2,5,5,4,Penerimaan dan Adopsi Teknologi Informasi,
+E08,T13,BERTopic,B8,4,2,2,Keuangan dan Perbankan Syariah,"Temanya sudah cukup jelas, tetapi sebagian besar contoh judunyal berada pada ranah ekonomi, keuangan, dan hukum syariah, bukan dibagian fokus inti dari Sistem Informasi."
+E09,T01,BERTopic,B4,2,5,4,,
+E09,T02,LDA,L2,4,5,4,,
+E09,T03,BERTopic,B6,4,5,4,,
+E09,T04,BERTopic,B7,5,5,4,,
+E09,T05,BERTopic,B9,3,4,4,,
+E09,T06,LDA,L1,1,3,2,,
+E09,T07,LDA,L3,4,5,4,,
+E09,T08,BERTopic,B10,4,5,5,,
+E09,T09,BERTopic,B1,2,5,4,,
+E09,T10,BERTopic,B3,1,4,4,,
+E09,T11,BERTopic,B5,4,5,5,,
+E09,T12,BERTopic,B2,4,5,5,,
+E09,T13,BERTopic,B8,4,2,2,,
+E10,T01,BERTopic,B4,4,4,5,NLP for Digital Social Listening,
+E10,T02,LDA,L2,2,5,4,Strategic Web Development,Keyword mengarah ke general web development tapi di example titles mengerucut ke arah DSS
+E10,T03,BERTopic,B6,5,4,3,Spatial System Development,
+E10,T04,BERTopic,B7,4,4,3,UI/UX Evaluation,
+E10,T05,BERTopic,B9,3,3,3,Social Computing Satisfaction,
+E10,T06,LDA,L1,2,3,3,IT Ethics,Keyword mengarah ke SLR namun pada contoh titles mengerucut ke arah ethics
+E10,T07,LDA,L3,3,4,4,User Behaviour Analysis,
+E10,T08,BERTopic,B10,4,4,4,IT Ethics & Governance,
+E10,T09,BERTopic,B1,2,5,3,Management Information System,Keyword mengarah ke KMS dan DSS tetapi contoh lebih ke arah general system development
+E10,T10,BERTopic,B3,2,5,3,Management Information System,
+E10,T11,BERTopic,B5,3,4,4,Strategic Information System Planning,Sesuai ruang lingkup perencanaan strategis tetapi keyword lebih dominan ke literature review
+E10,T12,BERTopic,B2,5,4,3,User Acceptance,
+E10,T13,BERTopic,B8,3,2,4,Sharia Economics,"Lebih general ke ekonomi syariah, dapat fokus ke arah sistem dan digital"

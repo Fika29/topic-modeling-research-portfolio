@@ -1,0 +1,66 @@
+﻿Topic_Code,Top_10_Keywords,Example_Titles,Interpretability (1-5),Usefulness_for_Research_Planning (1-5),Suggested_Label,Comments
+T01,"machine, classification, indonesian, algorithm, news, quran, translation, public, mining, reviews","- Analisis sentimen pada media sosial twitter terhadap tokoh gus dur menggunakan metode Naïve Bayes dan Support Vector Machine (SVM)
+- Support Vector Machine and Lexicon based Sentiment Analysis on Kartu Prakerja (Indonesia Pre-Employment Cards Government Initiatives)
+- Implementasi Text Mining untuk Advertising dengan Menggunakan Metode K-Means Clustering pada Data Tweets Gojek Indonesia
+- Sentiment Analysis for Popular e-traveling Sites in Indonesia using Naive Bayes
+- Analisis sentimen pengguna twitter terhadap layanan internet pt indosat tbk dengan metode k-nearest neighbor (k-nn) dan naive bayes classifier (nbc)",,,,
+T02,"system, information, design, development, management, web, application, analysis, jakarta, support","- Development of web-based spatial information system tourism industry event distribution (case study)
+- Fuzzy Analytical Hierarchy Process: Pendekatan dalam Sistem Pendukung Keputusan Lokasi Coffee Shop
+- A rule-based question answering system on relevant documents of Indonesian Quran Translation
+- Rancang Bangun Sistem Informasi Penilaian Kinerja Pegawai dalam Pengumpulan Dana Zakat Berbasis Balanced Scorecard (Studi Kasus: Badan Amil Zakat Daerah Kota Tangerang)
+- Rancang bangun sistem pendukung keputusan perangkingan calon karyawan menggunakan kombinasi metode analytical hierarchy process (Ahp) dan simple additive weighting (Saw)(studi …",,,,
+T03,"spatial, distribution, modeling language, unified modeling, uml, unified, city, language, webbased, modeling","- The development of a web-based spatial information system utilization of forest area (Case study: Sulawesi Island)
+- Perancangan Sistem Informasi Spasial Berbasis Web dalam Pengelolaan Tata Ruang Kota (Studi Kasus: Kota Semarang)
+- Pengembangan sistem informasi spasial berbasis web pada Sekolah Program Adiwiyata (studi kasus: Kota Tangerang)
+- Rancang bangun sistem informasi spasial Berbasis Web Persebaran Diniyah Takmiliyah Awaliyah (studi kasus: Kabupaten Sukabumi)
+- Rancang Bangun Sistem Informasi Spasial Berbasis Web Kualitas Air Sungai (Studi Kasus: DKI Jakarta)",,,,
+T04,"usability, user experience, experience, interface, usability testing, testing, questionnaire, application usability, ux, website","- Perancangan Ulang User Interface dan User Experience Menggunakan Usability Evaluation Methods dan Goal-Directed Design (Studi Kasus: InfoBMKG)
+- Evaluasi dan Perbaikan Desain User Interface Aplikasi Mall Kiniku Menggunakan Metode Usability Testing dan Pendekatan Human Centered Design (Hcd)
+- EVALUASI USABILITY APLIKASI DESAIN GRAFIS MENGGUNAKAN QUESTIONNAIRES NIELSEN'S ATTRIBUTES OF USABILITY (NAU)
+- Usability Evaluation Of Satusehat Application Using Usability Testing Method
+- Evaluation of User Interface of Mobile Applications Using the User Experience Questionnaire Method",,,,
+T05,"satisfaction, user satisfaction, computing satisfaction, computing, eucs, satisfaction eucs, enduser, enduser computing, user, 40","- Analisis pengukuran kualitas website terhadap kepuasan pengguna dengan metode WebQual 4.0 DAN End-User Computing Satisfaction (EUCS)(studi kasus: Berita Online RadarBekasi. id)
+- Pengujian kepuasan sistem informasi menggunakan end-user computing satisfaction studi kasus: Sistem Informasi Akademik UIN Syarif Hidayatullah Jakarta
+- User Satisfaction Analysis of Telecommunication Customer Service Mobile Applications Using the End User Computing Satisfaction (EUCS) Method
+- Analysis of User Satisfaction of Provider Applications Using Technology Acceptance Model and End User Computing Satisfaction
+- Analisis Kepuasan Pengguna Aplikasi M. Tix Menggunakan Model End User Computing Satisfaction (Eucs) Dan Delone And Mclean",,,,
+T06,"information, system, review, technology, literature, systematic, implementation, data, digital, islamic","- Menggagas Model Kebijakan Pangan Berkelanjutan : Transformasi Pertanian di Wilayah sub-Urban
+- Analisis Etika Penggunaan Data Konsumen dalam Platform E-Commerce
+- Penerapan balance scorecard pada perguruan tinggi di Indonesia: Tinjauan literatur sistematis
+- Pengaruh Etika Profesi Terhadap Keamanan Informasi Dalam Konteks Kebocoran Data Bsi (Bank Syariah Indonesia): Studi Literatur Sistematis
+- Peran dan Tanggung Jawab Etis Profesional TI dalam Mencegah Kebocoran Data Privasi",,,,
+T07,"user, analysis, application, model, service, satisfaction, acceptance, quality, system, use","- Factors Influencing the Continuance Intention of Telemedicine Application Usage Using the Extended Expectation Confirmation Model (EECM)
+- Switching Behavior Analysis of E-Government Application Using the Extended UTAUT Model
+- Technology acceptance model perilaku pengguna pada sistem enterprise dompet dhuafa
+- Continuance Use Intention Analysis on Paid Streaming Service Using Expectation-Confirmation Model (ECM)
+- Analisis sentimen pada media sosial twitter terhadap tokoh gus dur menggunakan metode Naïve Bayes dan Support Vector Machine (SVM)",,,,
+T08,"governance, security, ethical, information technology, ethics, information security, vulnerabilities, professional, iso, data","- Pengaruh Etika Profesi Terhadap Keamanan Informasi Dalam Konteks Kebocoran Data Bsi (Bank Syariah Indonesia): Studi Literatur Sistematis
+- Usulan model tata kelola teknologi informasi pada domain monitor, evaluate and assess dengan metode framework cobit 5
+- Peran dan Tanggung Jawab Etis Profesional TI dalam Mencegah Kebocoran Data Privasi
+- IT security governance evaluation with use of COBIT 5 framework: A case study on UIN Syarif Hidayatullah library information system
+- Evaluation of information technology governance using COBIT 5 framework focus APO13 and DSS05 in PPIKSN-BATAN",,,,
+T09,"decision, decision support, employee, knowledge management, support, knowledge, management, design, jakarta, islamic","- Design and analysis of management information system qurban (SIMAQ) at PKPU human initiative, east jakarta
+- Rancang bangun sistem informasi kepegawaian studi kasus: Bank Muamalat Indonesia
+- Analisis Dan Perancangan Sistem Informasi Penerimaan Praktek Kerja Lapangan (Studi Kasus: Suku Dinas Komunikasi, Informatika Dan Statistik Pemerintah Kota Administrasi Jakarta …
+- Sistem Informasi Evaluasi Kinerja Dosen (Studi Kasus: Fakultas Sains dan Teknologi Universitas Islam Negeri Syarif Hidayatullah Jakarta)
+- Aplikasi Sistem Informasi Pendaftaran Wisuda Berbasis Online Studi Kasus FST UIN Syarif Hidayatullah Jakarta",,,,
+T10,"pt, sales, supply, goods, marketing, production, relationship, customer, business, ecommerce","- Analisis dan Perancangan Sistem Informasi Inventory Barang pada PT Cipta Rasa Multindo S
+- Analisis Dan Perancangan Sistem Informasi Inventory Berbasis Web (Studi Kasus: Pt Meco Teknokonsultan Sinergi)
+- Perancangan sistem informasi inventory dan purchasing berbasis web menggunakan metode pieces Studi kasus: PT matahari department store distributional center & logistic
+- Inventory Information System (Case Study: Zahabi Hotel Jakarta)
+- Rancang Bangun Sistem Informasi Inventory Barang Berbasis Web Pada Artha Griya Kencana",,,,
+T11,"strategic, project, planning, review, success, strategy, literature review, information systems, literature, systematic","- Perkembangan Penerapan Praktik Perencanaan Strategi Sistem Informasi: Sebuah Systematic Literature Review
+- Perancangan Strategi Sistem Informasi di Era Digital: Sebuah Kajian Systematic Literature Review
+- Combining readiness and success constructs for exploring the information system implementation performance: A model development
+- Success model for measuring information system implementation: Literature review
+- Perencanaan Strategis Sistem Informasi Menggunakan Kerangka Ward and Peppard: Studi Kasus PT Mayasari Bakti",,,,
+T12,"acceptance, user acceptance, intention, utaut, model, extended, service, theory, use, influence","- Analisis penerimaan pengguna terhadap layanan aplikasi BSI Mobile di DKI Jakarta Menggunakan Model Unified Theory Acceptance And Use Of Technology (UTAUT) dan Delone & Mclean
+- Switching Behavior Analysis of E-Government Application Using the Extended UTAUT Model
+- Analisis penerimaan pengguna sistem informasi manajemen Dapodik paud-Dikmas menggunakan techonology acceptance model (tam) dan end-user computing satisfaction (eucs) pada paud …
+- Analisis kepuasan pengguna dan continuance use intention pada aplikasi e-commerce menggunakan expectation confirmation model.” bachelorThesis
+- Pengukuran perilaku penerimaan pengguna Dompet Dhuafa Enterprise System (DESI) menggunakan metode Technology Acceptance Model (TAM)",,,,
+T13,"sharia, halal, financial, sharia banking, islamic, banking, banks, covid19, indonesia, certification","- Fatwa-Fatwa Dewan Syariah Nasional Atas Aspek Hukum Islam Perbankan Syariah Di Indonesia
+- Are sharia financing schemes profitable? The case of Islamic rural banks in Indonesia
+- Ekonomi syariah di Indonesia: Tinjauan aspek hukum
+- The role of Sharia governance in fostering customer loyalty and trust in Indonesian Islamic banks: A systematic literature review
+- Literasi keuangan syariah: Teori dan praktik di Indonesia",,,,

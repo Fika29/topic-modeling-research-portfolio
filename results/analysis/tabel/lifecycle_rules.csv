@@ -1,0 +1,6 @@
+Order,Phase,Decision rule
+0,Insufficient data,documents 2010–2025 < 15
+1,Emerging,(first active year ≥ 2018 OR share 2010–2015 < 1%) AND OLS slope 2021–2025 > 0 AND share 2021–2025 ≥ 3%
+2,Growth,(MK p < 0.05 AND Sen slope > 0) OR (OLS slope 2010–2025 ≥ +0.002 AND OLS slope 2021–2025 ≥ +0.002)
+3,Declining,(MK p < 0.05 AND Sen slope < 0) OR (OLS slope 2010–2025 ≤ −0.002 AND OLS slope 2021–2025 ≤ −0.002) OR (share 2021–2025 < 0.5 × share 2010–2015 AND OLS slope 2021–2025 < 0)
+4,Maturity,none of the above (stable or non-monotonic share)

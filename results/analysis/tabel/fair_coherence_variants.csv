@@ -1,0 +1,8 @@
+Variant,LDA Cv,LDA word coverage,BERTopic Cv,BERTopic word coverage
+V0 Native corpus (each model's own tokens),0.4378 ± 0.0386,1.000 ± 0.000,0.5092 ± 0.0226,0.972 ± 0.007
+"V1 Shared reference, no correction",0.3494 ± 0.0361,1.000 ± 0.000,0.4746 ± 0.0229,0.784 ± 0.032
+V2 + lemmatization alignment only,0.3512 ± 0.0340,1.000 ± 0.000,0.4744 ± 0.0234,0.784 ± 0.032
+V3 + phrase splitting only,0.3494 ± 0.0361,1.000 ± 0.000,0.4742 ± 0.0212,0.969 ± 0.009
+V4 + both corrections (ver3.0 manuscript),0.3512 ± 0.0340,1.000 ± 0.000,0.4742 ± 0.0217,0.969 ± 0.009
+V5 + reference tokenization cleaned,0.3946 ± 0.0376,1.000 ± 0.000,0.4741 ± 0.0244,0.969 ± 0.009
+V6 + equal N = 10 unigrams (final),0.3946 ± 0.0376,1.000 ± 0.000,0.4743 ± 0.0228,0.968 ± 0.009

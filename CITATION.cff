@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite the article below."
+title: "Comparative Topic Modeling for Institutional Research Theme Mapping and Strategic Planning: data and code"
+type: software
+license: MIT
+date-released: 2026-12-01
+authors:
+  - family-names: Aini
+    given-names: Qurrotul
+    orcid: "https://orcid.org/0000-0002-2722-4755"
+    affiliation: "Syarif Hidayatullah Jakarta Islamic State University"
+  - family-names: Balqis
+    given-names: Fika Halimah
+    orcid: "https://orcid.org/0009-0005-7852-9371"
+    affiliation: "Syarif Hidayatullah Jakarta Islamic State University"
+  - family-names: Ramadhan
+    given-names: Daffa Al Haqi
+    orcid: "https://orcid.org/0009-0007-4543-5728"
+    affiliation: "Syarif Hidayatullah Jakarta Islamic State University"
+preferred-citation:
+  type: article
+  title: "Comparative Topic Modeling for Institutional Research Theme Mapping and Strategic Planning: Latent Dirichlet Allocation versus BERTopic in Higher Education"
+  journal: "International Journal of Intelligent Systems and Applications"
+  status: submitted
+  authors:
+    - family-names: Aini
+      given-names: Qurrotul
+    - family-names: Balqis
+      given-names: Fika Halimah
+    - family-names: Ramadhan
+      given-names: Daffa Al Haqi

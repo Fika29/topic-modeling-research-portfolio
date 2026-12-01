@@ -1,0 +1,14 @@
+Topic_Code,Set,Model,Topic_ID
+T01,A,BERTopic,4
+T02,B,LDA,2
+T03,A,BERTopic,6
+T04,A,BERTopic,7
+T05,A,BERTopic,9
+T06,B,LDA,1
+T07,B,LDA,3
+T08,A,BERTopic,10
+T09,A,BERTopic,1
+T10,A,BERTopic,3
+T11,A,BERTopic,5
+T12,A,BERTopic,2
+T13,A,BERTopic,8

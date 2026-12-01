@@ -1,0 +1,5 @@
+{
+  "K_star": 3,
+  "rule": "K with the highest mean Cv (shared reference, V6) across 10 seeds among K=3..15; K=2 excluded a priori because a binary split cannot represent a research portfolio (rule fixed before the final run; the global maximum is also reported)",
+  "auto_argmax_K": 3
+}

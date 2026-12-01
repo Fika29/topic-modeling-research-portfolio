@@ -1,0 +1,24 @@
+# Versions of the reported run (see results/experiments/env.json); Python 3.13
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+gensim==4.4.0
+nltk==3.10.4
+torch==2.15.0
+transformers==5.24.1
+sentence-transformers==6.3.0
+umap-learn==0.6.0
+hdbscan==0.8.44
+bertopic==0.17.4
+krippendorff==0.9.0
+matplotlib==3.11.2
+openpyxl==3.1.5
+pillow==12.3.0
+# only for data collection (code/scrape.py)
+requests
+python-dotenv
+deep-translator
+# only for code/legacy/
+# seaborn
+# pyLDAvis

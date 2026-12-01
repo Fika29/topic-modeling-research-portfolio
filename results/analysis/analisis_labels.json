@@ -1,0 +1,19 @@
+{
+  "LDA": {
+    "1": "IS Management, Governance & Literature Reviews",
+    "2": "Information System Design & Development",
+    "3": "User-Centred Evaluation: Acceptance, Satisfaction & Sentiment"
+  },
+  "BERTopic": {
+    "1": "Organizational IS Development: Administrative, HR & Decision Support Systems",
+    "2": "Technology Acceptance & Continuance Intention",
+    "3": "Inventory, Sales & Supply-Chain IS",
+    "4": "Sentiment Analysis, Text Mining & Machine Learning",
+    "5": "IS Strategic Planning & IS Success",
+    "6": "Web-Based Spatial IS (GIS) & UML Modelling",
+    "7": "Usability & UI/UX Evaluation",
+    "8": "Islamic Banking & Sharia Finance",
+    "9": "End-User Computing Satisfaction (EUCS)",
+    "10": "IT Governance, Information Security & Ethics"
+  }
+}

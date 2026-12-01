@@ -1,0 +1,14 @@
+Metric,"LDA (K=3, main)","LDA (K=4, alternative)",BERTopic
+Number of topics,3.00 ± 0.00,4.00 ± 0.00,11.50 ± 1.72
+Topic coherence Cv,0.3946 ± 0.0376,0.3906 ± 0.0372,0.4743 ± 0.0228
+NPMI,0.0310 ± 0.0169,0.0236 ± 0.0167,-0.0233 ± 0.0346
+Topic diversity (10 unigrams),0.7700 ± 0.0656,0.7000 ± 0.0624,0.9439 ± 0.0195
+Topic diversity (raw terms),0.7700 ± 0.0656,0.7000 ± 0.0624,0.9880 ± 0.0050
+"Silhouette, SBERT space (cosine)",0.0304 ± 0.0092,0.0177 ± 0.0098,0.0536 ± 0.0061
+"Silhouette, UMAP space",—,—,0.3567 ± 0.0270
+"Perplexity, in-sample",68.7 ± 1.1,69.4 ± 1.0,—
+"Perplexity, held-out 20%",109.1 ± 4.0,131.2 ± 6.5,—
+Outliers before reduction (%),—,—,12.60 ± 3.21
+Unassigned documents,6.0 ± 0.0,6.0 ± 0.0,—
+Fit time (s),2.59 ± 0.14,2.59 ± 0.20,2.94 ± 3.04
+Embedding time (s),—,—,6.77 ± 0.00
