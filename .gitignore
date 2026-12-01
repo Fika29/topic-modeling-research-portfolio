@@ -1,0 +1,11 @@
+# secrets
+.env
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+# embedding cache and rerun outputs
+_cache/
+results/experiments_rerun/
